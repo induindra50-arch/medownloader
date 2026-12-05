@@ -1,0 +1,6 @@
+{
+  "name": "VidSave — All-in-One Video Downloader",
+  "description": "Fast, lightweight, mobile-first video downloader for saving authorized web videos, open-archive media, and inspecting links across platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
