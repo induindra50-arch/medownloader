@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/ad-banner",
+      "destination": "/api/index?__route=/ad-banner"
+    },
+    {
+      "source": "/api/servers/:serverId/download",
+      "destination": "/api/download?serverId=:serverId"
+    },
+    {
+      "source": "/api/download",
+      "destination": "/api/download"
+    },
+    {
+      "source": "/api/index",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index?__route=/api/$1"
+    },
+    {
+      "source": "/((?!api/|ad-banner$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
