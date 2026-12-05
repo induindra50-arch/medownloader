@@ -131,8 +131,8 @@ export const SUPPORTED_PLATFORMS: readonly PlatformInfo[] = [
   },
   {
     id: 'all',
-    name: 'All Videos',
-    shortLabel: 'All Videos',
+    name: 'All Apps',
+    shortLabel: 'All Apps',
     exampleHint: 'Direct .mp4 / .webm, Archive.org, Wikimedia Commons',
     directDownloadNote: 'Supports direct video links, Internet Archive, Wikimedia Commons, and open HTML5 video pages.',
   },

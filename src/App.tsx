@@ -141,7 +141,7 @@ function loadPersistedSavedItems(): SavedVideoItem[] {
 }
 
 export default function App() {
-  const [selectedPlatform, setSelectedPlatform] = useState<PlatformId>('youtube');
+  const [selectedPlatform, setSelectedPlatform] = useState<PlatformId>('all');
   const [activeTab, setActiveTab] = useState<ActiveTab>('home');
   const [activeView, setActiveView] = useState<ActiveView>('main');
 
